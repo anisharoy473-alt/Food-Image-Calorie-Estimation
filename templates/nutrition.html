@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nutrition Guide - FoodCal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Food<span>Cal</span></div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/analyzer">Food Analyzer</a>
+        <a href="/nutrition">Nutrition Guide</a>
+        <a href="/about">About</a>
+    </div>
+</nav>
+
+
+<section class="section">
+
+    <h1>Nutrition Guide</h1>
+
+    <p class="section-subtitle">
+        Approximate nutritional values of common foods per 100 grams.
+    </p>
+
+
+    <div class="nutrition-table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Food</th>
+                    <th>Calories</th>
+                    <th>Protein</th>
+                    <th>Carbohydrates</th>
+                    <th>Fat</th>
+                    <th>Category</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for food in foods %}
+
+                <tr>
+                    <td>{{ food["Food"] }}</td>
+                    <td>{{ food["Calories"] }} kcal</td>
+                    <td>{{ food["Protein"] }} g</td>
+                    <td>{{ food["Carbohydrates"] }} g</td>
+                    <td>{{ food["Fat"] }} g</td>
+                    <td>{{ food["Category"] }}</td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+   
+
+</section>
+
+
+<footer>
+    <p>FoodCal | Food Nutrition Estimation Project</p>
+</footer>
+
+</body>
+</html>

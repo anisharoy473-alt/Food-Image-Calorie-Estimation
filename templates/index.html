@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodCal - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Food<span>Cal</span></div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/analyzer">Food Analyzer</a>
+        <a href="/nutrition">Nutrition Guide</a>
+        <a href="/about">About</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <p class="tagline">SMART FOOD • SIMPLE NUTRITION</p>
+
+        <h1>Know Your Food.<br>Know Your Nutrition.</h1>
+
+        <p>
+            Every meal has something to tell you about your health.
+            Discover the nutritional value of everyday foods and
+            understand what goes into your daily meals.
+        </p>
+
+
+        <a href="/analyzer" class="btn">Analyze Food</a>
+    </div>
+
+    <div class="hero-image-box">
+        <img src="{{ url_for('static', filename='uploads/hero.jpg') }}"
+             alt="Healthy food"
+             width="450"
+             height="380">
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Explore Food Categories</h2>
+
+    <p class="section-subtitle">
+        Discover different foods and learn more about their nutritional value.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="{{ url_for('static', filename='uploads/fresh fruits.jpg') }}"
+                 alt="Fresh fruits"
+                 width="210"
+                 height="150"
+                 class="card-image">
+
+            <h3>Fresh Fruits</h3>
+
+            <p>
+                Fruits are a natural source of vitamins, minerals
+                and fibre. Explore the nutritional value of popular
+                fruits and their role in a balanced diet.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="{{ url_for('static', filename='uploads/everyday meals.jpg') }}"
+                 alt="Everyday meals"
+                 width="210"
+                 height="150"
+                 class="card-image">
+
+            <h3>Everyday Meals</h3>
+
+            <p>
+                Learn about the calories and nutrients found in
+                common meals and everyday foods that are part
+                of our daily routine.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="{{ url_for('static', filename='uploads/protein.jpg') }}"
+                 alt="Protein foods"
+                 width="230"
+                 height="150"
+                 class="card-image">
+
+            <h3>Protein Foods</h3>
+
+            <p>
+                Discover protein-rich foods and understand how
+                protein contributes to muscle maintenance and
+                the normal functioning of the body.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Nutrition Made Simple</h2>
+
+    <p class="section-subtitle">
+        Understanding what's on your plate doesn't have to be complicated.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Calories</h3>
+
+            <p>
+                Calories represent the energy we get from food
+                to support our body's daily activities.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Protein</h3>
+
+            <p>
+                Protein helps the body build and repair tissues
+                and supports important body functions.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Carbohydrates & Fats</h3>
+
+            <p>
+                Carbohydrates and fats are important sources
+                of energy that help our body function.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>FoodCal | Eat Well. Live Balanced.</p>
+    <p>
+        &copy; 2026 FoodCal. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>

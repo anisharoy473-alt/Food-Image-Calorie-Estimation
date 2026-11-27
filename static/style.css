@@ -1,0 +1,453 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f7f0;
+    color: #26382e;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #254b38;
+}
+
+.logo span {
+    color: #e28b48;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #344b3d;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e28b48;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #e28b48;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 20px 0;
+    color: #254b38;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    color: #647368;
+}
+
+
+/* HERO FOOD VISUAL */
+
+.hero-box {
+    width: 350px;
+    height: 350px;
+    background: #e5eddf;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.food-circle {
+    font-size: 100px;
+}
+
+.second {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 65px;
+}
+
+.third {
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    font-size: 65px;
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #315b43;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e28b48;
+    transform: translateY(-2px);
+}
+
+
+/* SECTIONS */
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h1,
+.section h2 {
+    color: #254b38;
+}
+
+.section h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #738074;
+    margin-bottom: 35px;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #315b43;
+}
+
+.card p {
+    color: #778177;
+}
+
+
+/* BANNER */
+
+.banner {
+    margin: 20px 8% 70px;
+    padding: 55px 25px;
+    border-radius: 25px;
+    background: #e6eddf;
+    text-align: center;
+}
+
+.banner h2 {
+    color: #254b38;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    color: #657368;
+    margin-bottom: 25px;
+}
+
+
+/* UPLOAD SECTION */
+
+.upload-box {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.upload-label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #315b43;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #f8f7f0;
+    border-radius: 10px;
+}
+
+
+/* IMAGE PREVIEW */
+
+.uploaded-preview {
+    margin-top: 35px;
+}
+
+.food-preview {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+
+/* RESULTS */
+
+.result-box {
+    background: white;
+    padding: 35px;
+    margin: 40px auto;
+    max-width: 850px;
+    border-radius: 20px;
+}
+
+.food-name {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e28b48;
+    margin: 15px;
+}
+
+.nutrition-results {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.nutrition-card {
+    background: #eaf0e5;
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 140px;
+}
+
+.nutrition-card h3 {
+    color: #315b43;
+    font-size: 25px;
+}
+
+.nutrition-card p {
+    color: #738074;
+}
+
+
+/* WARNING AND ERROR */
+
+.warning {
+    background: #fff4e5;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 850px;
+    border-radius: 12px;
+    color: #77552f;
+}
+
+.error-box {
+    background: #ffe7e7;
+    color: #a33333;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 25px auto;
+    max-width: 600px;
+}
+
+
+/* TABLE */
+
+.nutrition-table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    min-width: 700px;
+}
+
+th {
+    background: #315b43;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+tr:hover {
+    background: #f2f5ed;
+}
+
+
+/* ABOUT */
+
+.about-card {
+    background: white;
+    padding: 30px;
+    margin: 25px auto;
+    max-width: 850px;
+    border-radius: 18px;
+    text-align: left;
+}
+
+.about-card h2 {
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    margin-bottom: 12px;
+    color: #657368;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #254b38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-box {
+        width: 260px;
+        height: 260px;
+    }
+
+    .food-circle {
+        font-size: 75px;
+    }
+
+    .second,
+    .third {
+        font-size: 50px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .section h1 {
+        font-size: 30px;
+    }
+
+    .upload-box {
+        padding: 25px;
+    }
+
+    .result-box {
+        padding: 20px;
+    }
+}

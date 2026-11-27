@@ -1,0 +1,93 @@
+
+Food,Calories,Protein,Carbohydrates,Fat,Category
+Apple,52,0.3,14,0.2,Fruits
+Banana,89,1.1,23,0.3,Fruits
+Orange,47,0.9,12,0.1,Fruits
+Pizza,266,11,33,10,Fast Food
+Burger,295,17,30,14,Fast Food
+Rice,130,2.7,28,0.3,Grains
+Bread,265,9,49,3.2,Grains
+Egg,155,13,1.1,11,Protein
+Idli,58,2,12,0.4,Indian Food
+Dosa,168,4,28,4,Indian Food
+Sandwich,250,10,30,8,Snacks
+Potato,77,2,17,0.1,Vegetables
+Mango,60,0.8,15,0.4,Fruits
+Pasta,131,5,25,1.1,Grains
+Samosa,262,4,32,14,Indian Snacks
+Kachori,300,6,35,16,Indian Snacks
+Pani Puri,150,3,25,5,Street Food
+Golgappa,150,3,25,5,Street Food
+Aloo Tikki,180,4,25,8,Street Food
+Papdi Chaat,250,6,35,10,Street Food
+Dahi Puri,220,5,32,8,Street Food
+Bhel Puri,200,5,30,7,Street Food
+Sev Puri,220,5,30,9,Street Food
+Pav Bhaji,300,7,40,12,Street Food
+Vada Pav,290,7,35,13,Street Food
+Misal Pav,350,12,45,14,Indian Food
+Chole Bhature,450,12,55,20,Indian Food
+Chole Kulche,350,12,45,10,Indian Food
+Aloo Paratha,260,6,35,11,Indian Food
+Paneer Paratha,320,10,35,15,Indian Food
+Luchi,290,5,40,14,Indian Food
+Luchi Alur Dom,380,7,50,18,Indian Food
+Roti,120,3.5,22,2,Indian Food
+Chapati,120,3.5,22,2,Indian Food
+Naan,262,9,45,5,Indian Food
+Butter Naan,310,8,44,12,Indian Food
+Dal,116,7,20,2,Indian Food
+Dal Makhani,220,8,25,10,Indian Food
+Rajma,127,8,22,1,Indian Food
+Chole,164,9,27,3,Indian Food
+Paneer Butter Masala,300,12,15,22,Indian Food
+Palak Paneer,230,12,12,15,Indian Food
+Chicken Curry,220,18,8,14,Indian Food
+Chicken Biryani,290,15,35,10,Indian Food
+Veg Biryani,220,5,35,7,Indian Food
+Mutton Biryani,320,16,35,14,Indian Food
+Fried Rice,220,5,35,7,Chinese Food
+Chow Mein,250,7,35,10,Chinese Food
+Hakka Noodles,230,7,32,8,Chinese Food
+Momos,180,6,25,6,Street Food
+Fried Momos,260,7,30,12,Street Food
+Spring Roll,200,5,25,9,Chinese Food
+Chicken Roll,320,14,30,15,Street Food
+Egg Roll,280,10,30,12,Street Food
+Paneer Roll,300,10,30,14,Street Food
+Kathi Roll,320,12,35,14,Street Food
+Fish Fry,250,18,12,15,Bengali Food
+Fish Cutlet,220,12,20,10,Bengali Food
+Chicken Cutlet,250,15,20,12,Snacks
+Vegetable Cutlet,180,4,25,8,Snacks
+Beguni,180,3,20,10,Bengali Snacks
+Aloo Chop,170,3,22,8,Bengali Snacks
+Mochar Chop,200,4,25,10,Bengali Snacks
+Telebhaja,220,4,25,12,Bengali Snacks
+Singara,200,4,25,10,Bengali Snacks
+Ghugni,160,8,20,5,Bengali Snacks
+Jhalmuri,180,5,25,7,Bengali Snacks
+Muri,110,3,23,1,Snacks
+Churmur,200,5,30,8,Street Food
+Dhokla,160,6,25,4,Indian Snacks
+Poha,180,4,30,5,Indian Food
+Upma,190,5,30,6,Indian Food
+Medu Vada,140,4,15,7,Indian Snacks
+Uttapam,200,5,30,7,Indian Food
+Pakora,250,5,25,15,Indian Snacks
+Onion Pakora,280,5,30,16,Indian Snacks
+French Fries,312,3.4,41,15,Fast Food
+Chicken Nuggets,296,15,18,18,Fast Food
+Hot Dog,290,11,30,15,Fast Food
+Pasta Alfredo,220,7,25,10,Italian Food
+Lasagna,250,14,25,10,Italian Food
+Mac And Cheese,300,12,30,15,Italian Food
+Ice Cream,207,3.5,24,11,Desserts
+Chocolate Cake,350,5,50,15,Desserts
+Gulab Jamun,300,5,45,12,Indian Desserts
+Rasgulla,186,4,38,1,Indian Desserts
+Sandesh,220,7,30,8,Indian Desserts
+Mishti Doi,150,5,20,5,Bengali Desserts
+Jalebi,350,4,60,15,Indian Desserts
+Laddu,320,6,45,14,Indian Desserts
+Rasmalai,200,6,25,8,Indian Desserts
